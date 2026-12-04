@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# Dados locais
+data/raw/*
+data/processed/*
+
+# Exceções: manter os diretórios no Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
